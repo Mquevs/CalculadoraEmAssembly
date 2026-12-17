@@ -15,7 +15,6 @@ gcc -m64 -no-pie trab.o -o trab.x
 
 ```bash
 ./trab.x 5.5 a 2.2    # por argumentos
-./trab.x              # ou por entrada padrão: 3.0 m 4.0
 ```
 
 ## Saída
